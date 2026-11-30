@@ -1,6 +1,6 @@
-AI Intern Take-Home Assignment
+AI Intern Take-Home Assignment:
 
-Environment Setup
+Environment Setup:
 
 1. Clone the GitHub repository and open the project folder.
 2. Create a virtual environment:
@@ -31,13 +31,15 @@ The script fetches five posts from a public API. If the request fails, it return
 
 The answers for Part 3 are available in ANSWERS.md.
 
-Assumptions
+Assumptions:
 
 - Duplicate tickets are identified using their ticket ID.
 - The first occurrence of a duplicate ticket is kept.
 - A predefined set of common English stop words is used.
 - The API request has a timeout of 10 seconds.
-  Challenges
+- - Basic stemming is applied using NLTK's PorterStemmer.
+
+Challenges:
 
 While setting up the virtual environment, I encountered a PowerShell execution policy error. I resolved it using the following command:
 

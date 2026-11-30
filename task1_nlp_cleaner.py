@@ -3,6 +3,8 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from nltk.stem import PorterStemmer
+stemmer = PorterStemmer()
 
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
@@ -59,7 +61,7 @@ def preprocess_text(text):
 
     for word in words:
         if word not in STOP_WORDS:
-            tokens.append(word)
+            tokens.append(stemmer.stem(word))
 
     return tokens
 

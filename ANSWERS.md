@@ -1,6 +1,6 @@
 Part 3: Prompt Engineering, RAG and AI Safety
 
-Scenario A: Prompt Engineering and Controlling Hallucinations\*\*
+Scenario A: Prompt Engineering and Controlling Hallucinations
 
 System Prompt:
 
@@ -55,7 +55,7 @@ This is called direct prompt injection. The user is trying to make the AI ignore
 
 Two practical defensive measures:
 
-1. Input validation and prompt separation:\*\* I would keep system instructions separate from user input and instruct the AI not to follow requests that attempt to override its rules. Suspicious requests can also be flagged before being sent to the model. However, input filtering alone cannot prevent every attack.
+1. Input validation and prompt separation: I would keep system instructions separate from user input and instruct the AI not to follow requests that attempt to override its rules. Suspicious requests can also be flagged before being sent to the model. However, input filtering alone cannot prevent every attack.
 
 2. Access control: I would check the user's permissions before retrieving documents. If the user is not allowed to access confidential salary records, those records should not be included in the AI's context.
 
