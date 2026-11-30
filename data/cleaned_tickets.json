@@ -17,12 +17,12 @@
         "query": "What is the company policy on remote work and WFH days?",
         "status": "closed",
         "tokens": [
-            "company",
-            "policy",
-            "remote",
+            "compani",
+            "polici",
+            "remot",
             "work",
             "wfh",
-            "days"
+            "day"
         ]
     },
     {
@@ -33,10 +33,10 @@
         "tokens": [
             "laptop",
             "screen",
-            "flickering",
+            "flicker",
             "latest",
-            "windows",
-            "update"
+            "window",
+            "updat"
         ]
     },
     {
@@ -48,9 +48,9 @@
             "submit",
             "travel",
             "meal",
-            "expense",
-            "reimbursement",
-            "receipts"
+            "expens",
+            "reimburs",
+            "receipt"
         ]
     },
     {
@@ -61,12 +61,12 @@
         "tokens": [
             "paid",
             "sick",
-            "leave",
-            "days",
-            "interns",
+            "leav",
+            "day",
+            "intern",
             "full",
             "time",
-            "employees",
+            "employe",
             "get"
         ]
     },
@@ -78,7 +78,7 @@
         "tokens": [
             "cannot",
             "connect",
-            "office",
+            "offic",
             "wi",
             "fi",
             "network",
